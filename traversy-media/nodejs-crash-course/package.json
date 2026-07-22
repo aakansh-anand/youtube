@@ -1,0 +1,28 @@
+{
+  "name": "nodejs-crash-course",
+  "version": "1.0.0",
+  "description": "Node js crash course",
+  "main": "index.js",
+  "scripts": {
+    "start:file": "node --env-file=.env file-server.js",
+    "start:api": "node --env-file=.env api-server.js",
+    "html": "nodemon --env-file=.env html-server.js",
+    "api": "nodemon --env-file=.env api-server.js",
+    "file": "nodemon --env-file=.env file-demo.js",
+    "path": "nodemon --env-file=.env path-demo.js",
+    "os": "nodemon --env-file=.env os-demo.js",
+    "url": "nodemon --env-file=.env url-demo.js",
+    "crypto": "nodemon --env-file=.env crypto-demo.js",
+    "events": "nodemon --env-file=.env events-demo.js"
+  },
+  "keywords": [
+    "nodejs",
+    "crash-course"
+  ],
+  "author": "Aakansh Anand",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

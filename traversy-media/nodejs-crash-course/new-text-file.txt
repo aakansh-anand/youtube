@@ -1,0 +1,2 @@
+This is a new file created using fs.promises.writeFile to learn how to write files asynchronously in Node.js.
+This is a new line added to file using fs.promises.appendFile to learn how to append data to files asynchronously in Node.js. This line will be added everytime I run the function so there will be alot of lines added to the file.
