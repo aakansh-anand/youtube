@@ -1,0 +1,12 @@
+{
+  "name": "Complete Authentication System learnings",
+  "version": "1.0.0",
+  "description": "A complete system of authentication and authorization using Node.js, Express, MongoDB, JWT, and Bcrypt. With Login, Registration, Password Reset, and Email Verification functionalities, Logout, Logout from all devices and more...",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
